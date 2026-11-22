@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="星羅の文庫">
+  <!-- 星羅の文庫のロゴ: 雲居の文庫と同じ組み（紋のような丸と開いた本）に、連なる星（星羅）を置く -->
+  <defs>
+    <!-- 四つの光条の星（中心 0,0・半径 1） -->
+    <path id="star4" d="M0-1Q.14-.14 1 0Q.14.14 0 1Q-.14.14-1 0Q-.14-.14 0-1Z"/>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#f5efe0"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#3f2d66" stroke-width="24"/>
+  <g fill="#c9a24b">
+    <use href="#star4" transform="translate(312 168) scale(62)"/>
+    <use href="#star4" transform="translate(184 196) scale(46)"/>
+    <use href="#star4" transform="translate(250 122) scale(24)"/>
+    <use href="#star4" transform="translate(246 244) scale(22)"/>
+    <use href="#star4" transform="translate(378 236) scale(22)"/>
+    <use href="#star4" transform="translate(130 250) scale(16)"/>
+  </g>
+  <path d="M112 296 Q184 256 256 296 Q328 256 400 296 L400 366 Q328 326 256 366 Q184 326 112 366 Z" fill="#3f2d66"/>
+  <path d="M256 296 V366" stroke="#f5efe0" stroke-width="7"/>
+</svg>
